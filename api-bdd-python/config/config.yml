@@ -1,0 +1,20 @@
+default:
+  base_url: https://reqres.in
+  timeout_seconds: 10
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+
+staging:
+  base_url: https://reqres.in
+  timeout_seconds: 10
+  headers:
+    Accept: application/json
+    Content-Type: application/json
+
+prod:
+  base_url: https://reqres.in
+  timeout_seconds: 10
+  headers:
+    Accept: application/json
+    Content-Type: application/json
