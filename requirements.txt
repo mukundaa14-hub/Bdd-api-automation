@@ -1,0 +1,7 @@
+behave==1.2.6
+requests==2.32.3
+PyYAML==6.0.2
+faker==25.0.0
+jsonschema==4.23.0
+Flask==3.0.3
+jmespath==1.0.1
