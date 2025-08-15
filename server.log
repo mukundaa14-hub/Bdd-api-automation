@@ -1,0 +1,73 @@
+/workspace/src/mock_server/app.py:135: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  start = datetime.utcnow() + timedelta(days=random.randint(1, 60))
+ * Serving Flask app 'app'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/search HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/search HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/search HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/search HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/search HTTP/1.1" 200 -
+[booking.reservations] Idempotency-Key=None
+[booking.reservations] generated reservation_id=res_RDVK8ECH
+/workspace/src/mock_server/app.py:347: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "created_at": datetime.utcnow().isoformat() + "Z"
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/reservations HTTP/1.1" 200 -
+[booking.reservations] Idempotency-Key=None
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/reservations HTTP/1.1" 200 -
+/workspace/src/mock_server/app.py:372: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.utcnow()
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /booking/reservations/res_RDVK8ECH/cancel HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+/workspace/src/mock_server/app.py:439: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  {"ts": datetime.utcnow().isoformat() + "Z", "status": "label_created"}
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/shipments HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/shipments HTTP/1.1" 200 -
+/workspace/src/mock_server/app.py:460: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  shp["events"].append({"ts": datetime.utcnow().isoformat() + "Z", "status": next_status})
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /delivery/shipments/shp_7CF1W4LH/tracking HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /delivery/shipments/shp_7CF1W4LH/tracking HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /delivery/shipments/shp_7CF1W4LH/tracking HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /delivery/quotes HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "[31m[1mPOST /delivery/quotes HTTP/1.1[0m" 429 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+[ecommerce.products] args={'sort': 'price', 'order': 'desc'}
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /ecommerce/products?sort=price&order=desc HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /ecommerce/cart HTTP/1.1" 200 -
+[ecommerce.checkout] Idempotency-Key=None
+[ecommerce.checkout] generated order_id=order_9RJ51G09
+/workspace/src/mock_server/app.py:257: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "created_at": datetime.utcnow().isoformat() + "Z"
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /ecommerce/checkout HTTP/1.1" 200 -
+[ecommerce.checkout] Idempotency-Key=None
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /ecommerce/checkout HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+[ecommerce.products] args={}
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /ecommerce/products HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "GET /education/courses HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /__test/reset HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "[31m[1mPOST /education/enrollments HTTP/1.1[0m" 409 -
+/workspace/src/mock_server/app.py:505: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  "created_at": datetime.utcnow().isoformat() + "Z"
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /education/enrollments HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /education/enrollments/enr_N558LXY7/complete HTTP/1.1" 200 -
+127.0.0.1 - - [14/Aug/2025 15:03:33] "POST /education/enrollments HTTP/1.1" 200 -
