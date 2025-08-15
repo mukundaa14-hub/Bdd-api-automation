@@ -1,0 +1,9 @@
+delivery:
+  base_url: https://api.example.com/delivery
+  timeout_seconds: 5
+education:
+  base_url: https://api.example.com/education
+  timeout_seconds: 5
+stock_market:
+  base_url: https://api.example.com/stocks
+  timeout_seconds: 5
