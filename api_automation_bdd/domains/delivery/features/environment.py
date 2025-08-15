@@ -4,6 +4,7 @@ from typing import Any
 
 from framework.bdd_env import before_all as core_before_all
 from framework.bdd_env import after_all as core_after_all
+from framework.bdd_env import after_step as core_after_step
 from framework.config_loader import get_domain_base_url
 from domains.delivery.clients.delivery_client import DeliveryClient
 
@@ -19,3 +20,7 @@ def before_all(context: Any) -> None:
 
 def after_all(context: Any) -> None:
 	core_after_all(context)
+
+
+def after_step(context: Any, step: Any) -> None:
+	core_after_step(context, step)
